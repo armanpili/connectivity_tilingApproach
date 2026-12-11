@@ -26,7 +26,7 @@ Pili, A. N., Marx, A. J., Fletcher, R. J. (2026). Scalable and Efficient Functio
 
 ### Repository structure
 
-To reproduce the workflow, make sure to create the following folders within the repository, and download data files at (https://figshare.com/s/afb7eae2e031ed01fb5b)
+To reproduce the workflow, make sure to create the following folders within the repository, and download data files at (10.6084/m9.figshare.31971351)
 
 - **./data/** # contains subfolders of the modelling landscape  ([?]_stack.tif) and metadata ([?].rds).
 - **./figures** # path for figures
